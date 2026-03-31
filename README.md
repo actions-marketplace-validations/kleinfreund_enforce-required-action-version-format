@@ -34,23 +34,23 @@ Enforces the required version format for GitHub Actions uses statements referenc
 **Basic usage**
 
 ```yaml
-      - uses: actions/checkout@v4
-      - uses: kleinfreund/enforce-required-action-version-format@v1
+- uses: actions/checkout@v4
+- uses: kleinfreund/enforce-required-action-version-format@v1
 ```
 
 **Usage with all inputs**:
 
 ```yaml
-      - uses: actions/checkout@v4
-      - uses: kleinfreund/enforce-required-action-version-format@v1
-        with:
-          patterns: |
-            .github/workflows/*.yml
-            .github/workflows/*.yaml
-            .github/actions/**/*.yml
-            .github/actions/**/*.yaml
-          required-version-format: sha-256
-          report-level: warning
+- uses: actions/checkout@v4
+- uses: kleinfreund/enforce-required-action-version-format@v1
+  with:
+    patterns: |
+      .github/workflows/*.yml
+      .github/workflows/*.yaml
+      .github/actions/**/*.yml
+      .github/actions/**/*.yaml
+    required-version-format: sha-256
+    report-level: warning
 ```
 
 ## Workflow permissions
@@ -148,7 +148,7 @@ This action doesn't require any permissions, but it does require the repository 
 **Basic usage**:
 
 ```sh
-node cli.js
+node cli.mjs
 ```
 
 **Usage with all arguments**:
@@ -156,7 +156,7 @@ node cli.js
 The arguments are named and behave exactly like those of the GitHub Action except for `patterns` which is comma-separated instead of newline-separated.
 
 ```sh
-node cli.js \
+node cli.mjs \
 	--patterns '../balatrolator.com/.github/workflows/*.yml,../balatrolator.com/.github/workflows/*.yaml' \
 	--required-version-format sha-256 \
 	--report-level warning
