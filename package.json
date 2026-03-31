@@ -35,7 +35,7 @@
 		}
 	},
 	"scripts": {
-		"build": "node esbuild.js",
+		"build": "node esbuild.mjs",
 		"test": "vitest run --coverage",
 		"test:watch": "vitest watch",
 		"lint": "run-p lint:*",
