@@ -20,12 +20,22 @@
 		"node",
 		"sha"
 	],
-	"engines": {
-		"node": ">=20"
-	},
 	"type": "commonjs",
+	"engines": {
+		"node": ">=24"
+	},
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": "^24.14.1"
+		},
+		"packageManager": {
+			"name": "npm",
+			"version": "^11.11.0"
+		}
+	},
 	"scripts": {
-		"build": "node esbuild.mjs",
+		"build": "node esbuild.js",
 		"test": "vitest run --coverage",
 		"test:watch": "vitest watch",
 		"lint": "run-p lint:*",
@@ -36,23 +46,23 @@
 		"prepare": "husky"
 	},
 	"dependencies": {
-		"@actions/core": "^1.11.1",
-		"@actions/glob": "^0.5.0",
-		"yaml": "^2.7.0"
+		"@actions/core": "^3.0.0",
+		"@actions/glob": "^0.6.1",
+		"yaml": "^2.8.3"
 	},
 	"devDependencies": {
-		"@commitlint/cli": "^19.8.0",
-		"@commitlint/config-conventional": "^19.8.0",
-		"@eslint/js": "^9.23.0",
-		"@stylistic/eslint-plugin": "^4.2.0",
-		"@vitest/coverage-v8": "^3.0.9",
-		"esbuild": "~0.25.1",
-		"eslint": "^9.23.0",
-		"globals": "^16.0.0",
+		"@commitlint/cli": "^20.5.0",
+		"@commitlint/config-conventional": "^20.5.0",
+		"@eslint/js": "^10.0.1",
+		"@stylistic/eslint-plugin": "^5.10.0",
+		"@vitest/coverage-v8": "^4.1.2",
+		"esbuild": "~0.27.4",
+		"eslint": "^10.1.0",
+		"globals": "^17.4.0",
 		"husky": "^9.1.7",
-		"lockfile-lint": "^4.14.0",
-		"npm-run-all2": "^7.0.2",
+		"lockfile-lint": "^5.0.0",
+		"npm-run-all2": "^8.0.4",
 		"standard": "^17.1.2",
-		"vitest": "^3.0.9"
+		"vitest": "^4.1.2"
 	}
 }

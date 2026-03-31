@@ -7,7 +7,7 @@ await build({
 	bundle: true,
 	minify: true,
 	platform: 'node',
-	target: 'node20.19',
+	target: 'node24.14',
 	format: 'cjs',
 	outfile: 'dist/index.js',
 })

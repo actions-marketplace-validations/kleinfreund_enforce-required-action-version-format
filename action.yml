@@ -1,7 +1,7 @@
 name: 'enforce-required-action-version-format'
 description: 'Enforces the required version format for GitHub Actions uses statements referencing third-party actions'
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'
 inputs:
   patterns:

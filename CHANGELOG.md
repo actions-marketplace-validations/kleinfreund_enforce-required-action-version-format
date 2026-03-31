@@ -1,3 +1,9 @@
+## 2.0.0 (2026-03-31)
+
+### ⚠ BREAKING CHANGES
+
+* Require Node.js v24.
+
 ## 1.0.0 (2025-03-28)
 
 ### Features

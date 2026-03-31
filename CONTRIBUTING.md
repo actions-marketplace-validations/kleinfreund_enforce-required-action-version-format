@@ -9,7 +9,7 @@ This project follows a [code of conduct](https://github.com/kleinfreund/package.
 The following software will be required to contribute to this project:
 
 - git
-- Node.js (version 20.19.0 or higher)
+- Node.js (see `.node-version` file)
 
 ## Development
 
